@@ -25,7 +25,7 @@
 # cq = 19
 
 [paths]
-# fonts_dir = "/run/media/kyonax/Da_ Disk/dev/github-kyonax/subtitle-studio/fonts"
+# fonts_dir = "/run/media/kyonax/Storage/Proyectos/codigo/github-kyonax/subtitle-studio/fonts"
 # models_dir = "~/.cache/subtitle-studio/models"
 
 [auth]

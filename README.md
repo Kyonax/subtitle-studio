@@ -23,7 +23,7 @@ says what it is, the ai file holds the exact values an agent needs.
    Python 3.12 automatically, the system Python is not used.
 
    ```bash
-   cd "/run/media/kyonax/Da_ Disk/dev/github-kyonax/subtitle-studio"
+   cd "/run/media/kyonax/Storage/Proyectos/codigo/github-kyonax/subtitle-studio"
    uv sync --all-extras
    ```
 

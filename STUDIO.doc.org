@@ -8,7 +8,7 @@ by heading path, the headings are the outline.
 * IDENTITY
 
 | Name    | =subtitle-studio=                                  |
-| Root    | ="/run/media/kyonax/Da_ Disk/dev/github-kyonax/subtitle-studio"=                       |
+| Root    | ="/run/media/kyonax/Storage/Proyectos/codigo/github-kyonax/subtitle-studio"=                       |
 | Kind    | Local-first CLI + TUI pipeline, Python 3.12 (uv)   |
 | Domain  | Video and audio to styled, translatable subtitles  |
 | Status  | Working end to end, verified on real footage       |

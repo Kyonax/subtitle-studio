@@ -10,7 +10,7 @@ Always through uv from the project root (system Python is 3.14 and has no ML
 wheels, the venv is pinned 3.12):
 
 #+begin_example
-cd "/run/media/kyonax/Da_ Disk/dev/github-kyonax/subtitle-studio"
+cd "/run/media/kyonax/Storage/Proyectos/codigo/github-kyonax/subtitle-studio"
 uv run subtitle-studio <command> ...
 #+end_example
 
